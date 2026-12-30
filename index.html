@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fixed-Price Condo Electrical Estimator | VoltSpec Electrical Services</title>
+  <meta name="description" content="Get an instant, transparent, fixed-price electrical estimate for Makati, BGC, Mandaluyong, and Ortigas. Supervised and warrantied by PRC-Licensed Electrical Engineers." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#D97706" />
+          <path d="M20 5L8 10V19.5C8 27.1 13.1 33.8 20 35.8C26.9 33.8 32 27.1 32 19.5V10L20 5Z" fill="#0F172A" />
+          <path d="M22.2 12L14.5 22H19.6L17.8 29L25.5 19H20.4L22.2 12Z" fill="#F59E0B" />
+        </svg>
+        <div>
+          <div class="brand-name" data-bind="brandName">VoltSpec Electrical Services</div>
+          <div class="brand-sub">PRC-Licensed REE Supervised</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#estimator">Price Estimator</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#how-qa-works">5-Point QA</a>
+        <a href="#faq">FAQ</a>
+        <a href="#estimator" class="nav-cta">Get Instant Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">Central Condo Belt · Makati · BGC · Mandaluyong · Ortigas</div>
+        <h1>Know Your Electrical Price <span style="color:#fbbf24;">Before</span> Anyone Enters Your Unit.</h1>
+        <p class="lead" data-bind="subTagline">
+          Remotely QA-checked and warrantied by PRC-Licensed Registered Electrical Engineers across Makati, BGC, Mandaluyong &amp; Ortigas.
+        </p>
+        <div class="hero-pills">
+          <span class="trust-pill"><span class="dot"></span>Fixed Labor Menu</span>
+          <span class="trust-pill"><span class="dot"></span>PEC-Compliant Wiring</span>
+          <span class="trust-pill"><span class="dot"></span>PMO Work Permit Ready</span>
+          <span class="trust-pill"><span class="dot"></span>30-Day REE Warranty</span>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Service highlights">
+        <div class="hero-card-title">Transparent Engineering Benchmarks</div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="num">30 sec</div>
+            <div class="lbl">Instant fixed-price estimate</div>
+          </div>
+          <div class="stat-box">
+            <div class="num">₱0 Fee</div>
+            <div class="lbl">Travel inside Central Condo Belt</div>
+          </div>
+          <div class="stat-box">
+            <div class="num">5-Point</div>
+            <div class="lbl">Photo/video REE QA sign-off</div>
+          </div>
+          <div class="stat-box">
+            <div class="num">30 Days</div>
+            <div class="lbl">Written workmanship warranty</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE ESTIMATOR -->
+  <main class="section" id="estimator">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Interactive Price Benchmark</div>
+        <h2>Build Your Electrical Estimate</h2>
+        <p>Select your location, service scope, and material preference. No haggling, no surprise callout charges.</p>
+      </div>
+
+      <div class="estimator-layout">
+        <!-- LEFT: 4-STEP BUILDER -->
+        <div class="builder-col">
+          <!-- STEP 1 -->
+          <section class="step-card" aria-labelledby="step1-title">
+            <div class="step-head">
+              <div class="step-badge">1</div>
+              <div>
+                <h3 id="step1-title">Location &amp; Property Type</h3>
+                <p>Zero travel fee across Makati, BGC/Taguig, Mandaluyong, and Pasig/Ortigas.</p>
+              </div>
+            </div>
+
+            <div class="sub-label">Service Area</div>
+            <div class="pill-grid" id="zone-container"></div>
+            <div id="zone-callout" class="callout warn" style="display:none;"></div>
+
+            <div class="sub-label">Property Type</div>
+            <div class="pill-grid" id="property-container"></div>
+            <div id="condo-callout" class="callout info" style="display:none;">
+              <span><strong>Condo PMO Ready:</strong> Every condominium job includes a signed PRC-REE supervision endorsement letter and technician ID sheet ready for your Property Management Office Work Permit.</span>
+            </div>
+          </section>
+
+          <!-- STEP 2 -->
+          <section class="step-card" aria-labelledby="step2-title">
+            <div class="step-head">
+              <div class="step-badge">2</div>
+              <div>
+                <h3 id="step2-title">Select Your Services (Labor Only)</h3>
+                <p>Pick one or more fixed-price packages. Quantities, meter runs, and options adjust automatically.</p>
+              </div>
+            </div>
+
+            <div class="service-list" id="service-container"></div>
+
+            <label class="addon-toggle" for="after-hours-toggle">
+              <div class="addon-toggle-left">
+                <input type="checkbox" id="after-hours-toggle" />
+                <div>
+                  <strong>Priority / After-Hours Quiet Troubleshooting</strong>
+                  <small>Evening slot (6–9 PM) for non-drilling diagnostics &amp; breaker checks</small>
+                </div>
+              </div>
+              <span class="addon-price" id="after-hours-price">+₱500</span>
+            </label>
+          </section>
+
+          <!-- STEP 3 -->
+          <section class="step-card" aria-labelledby="step3-title">
+            <div class="step-head">
+              <div class="step-badge">3</div>
+              <div>
+                <h3 id="step3-title">Materials Preference</h3>
+                <p>Wire and breaker quality is where electrical fires and price disputes happen. Choose how you want materials handled.</p>
+              </div>
+            </div>
+
+            <div class="radio-stack" id="material-container"></div>
+          </section>
+
+          <!-- STEP 4 -->
+          <section class="step-card" aria-labelledby="step4-title">
+            <div class="step-head">
+              <div class="step-badge">4</div>
+              <div>
+                <h3 id="step4-title">Preferred Schedule &amp; Booking Details</h3>
+                <p>Share your preferred slot and condo/unit info to generate a ready-to-send booking ticket.</p>
+              </div>
+            </div>
+
+            <div class="sub-label">Preferred Time Slot</div>
+            <div class="pill-grid" id="schedule-container"></div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="cust-name">Full Name</label>
+                <input type="text" id="cust-name" placeholder="e.g., Juan Dela Cruz" />
+              </div>
+              <div class="field">
+                <label for="cust-mobile">Mobile / Viber Number</label>
+                <input type="tel" id="cust-mobile" placeholder="e.g., 0917 123 4567" />
+              </div>
+              <div class="field full">
+                <label for="cust-building">Condo / Building Name &amp; Unit No.</label>
+                <input type="text" id="cust-building" placeholder="e.g., Sheridan Towers South, Unit 1812" />
+              </div>
+              <div class="field full">
+                <label for="cust-notes">Issue Description / Notes (Optional)</label>
+                <textarea id="cust-notes" rows="3" placeholder="e.g., Kitchen breaker trips when induction cooker runs; condo admin allows Mon–Sat 9 AM–5 PM"></textarea>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- RIGHT: STICKY SUMMARY -->
+        <aside class="summary-col" id="summary-panel" aria-label="Live estimate summary">
+          <div class="summary-card">
+            <div class="summary-header">
+              <h3>Your Live Estimate</h3>
+              <p id="summary-subtitle">Engineer-benchmarked fixed labor quote</p>
+            </div>
+            <div class="summary-body">
+              <div class="summary-context" id="summary-context"></div>
+              <div id="summary-content"></div>
+
+              <div class="summary-actions">
+                <button type="button" class="btn btn-primary" id="btn-messenger" disabled>
+                  Book via Facebook Messenger
+                </button>
+                <button type="button" class="btn btn-secondary" id="btn-copy" disabled>
+                  Copy Booking Ticket (Viber / SMS)
+                </button>
+                <button type="button" class="btn btn-outline" id="btn-print" disabled>
+                  Print / Save Quote PDF
+                </button>
+              </div>
+
+              <div class="summary-guarantee">
+                <span>✓ No cash to technicians — GCash / Bank Transfer only</span>
+                <span>✓ Final job approved remotely by PRC-Licensed REE</span>
+                <span>✓ Written 30-day workmanship warranty certificate</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- COMPARISON TABLE -->
+  <section class="section alt-section" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Why Switch</div>
+        <h2>Random FB Marketplace Electrician vs. Us</h2>
+        <p>Built to solve the exact "hit-or-miss quality and haggling" headache of hiring tradespeople online.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>What Matters</th>
+              <th>Random FB Marketplace Tech</th>
+              <th class="us-col" data-bind="brandName">VoltSpec Electrical Services</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="feature">Pricing Clarity</td>
+              <td class="them"><span class="mark-no">✕</span> "Tingnan muna natin" + surprise add-ons</td>
+              <td class="us"><span class="mark-yes">✓</span> Fixed upfront labor menu before booking</td>
+            </tr>
+            <tr>
+              <td class="feature">Technical Supervision</td>
+              <td class="them"><span class="mark-no">✕</span> Self-taught or unverified credentials</td>
+              <td class="us"><span class="mark-yes">✓</span> Remotely QA-checked by PRC-Licensed REEs</td>
+            </tr>
+            <tr>
+              <td class="feature">Wire &amp; Breaker Safety</td>
+              <td class="them"><span class="mark-no">✕</span> Often mismatched or unbranded online parts</td>
+              <td class="us"><span class="mark-yes">✓</span> Strict PEC wire-to-breaker sizing &amp; verified brands</td>
+            </tr>
+            <tr>
+              <td class="feature">Condo PMO Permits</td>
+              <td class="them"><span class="mark-no">✕</span> Missing IDs, rejected at guardhouse</td>
+              <td class="us"><span class="mark-yes">✓</span> Work Permit endorsement pack &amp; uniformed techs</td>
+            </tr>
+            <tr>
+              <td class="feature">After-Service Warranty</td>
+              <td class="them"><span class="mark-no">✕</span> Ghosted once cash is paid</td>
+              <td class="us"><span class="mark-yes">✓</span> Cashless payment + 30-day REE Warranty Certificate</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-POINT QA WORKFLOW -->
+  <section class="section" id="how-qa-works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Engineering Governance</div>
+        <h2>Our 5-Point Remote REE Quality Guarantee</h2>
+        <p>Before our technician leaves your unit, they must submit all five proofs to our supervising PRC-Licensed Electrical Engineer.</p>
+      </div>
+
+      <div class="qa-grid">
+        <article class="qa-step">
+          <div class="qa-num">Proof 01</div>
+          <h4>Before Photo</h4>
+          <p>Documents the existing outlet, appliance stub-out, or panel board condition and breaker label before work begins.</p>
+        </article>
+        <article class="qa-step">
+          <div class="qa-num">Proof 02</div>
+          <h4>PEC Spec Match</h4>
+          <p>Close-up verifying exact wire gauge (mm²) matches the circuit breaker ampacity rating (AT) per Philippine Electrical Code.</p>
+        </article>
+        <article class="qa-step">
+          <div class="qa-num">Proof 03</div>
+          <h4>Terminations &amp; Panel</h4>
+          <p>Tight terminal lugs, proper insulation/connectors, clean conduit dressing, and clear breaker directory labels.</p>
+        </article>
+        <article class="qa-step">
+          <div class="qa-num">Proof 04</div>
+          <h4>Live Instrument Test</h4>
+          <p>Multimeter voltage check plus outlet polarity &amp; grounding tester photo proving zero reversed polarity or open ground.</p>
+        </article>
+        <article class="qa-step">
+          <div class="qa-num">Proof 05</div>
+          <h4>Spotless Clean-Up</h4>
+          <p>Work area wiped clean, dust removed, and debris cleared — followed by your Digital 30-Day Warranty Certificate.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Common Questions</div>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything condo owners, tenants, and property managers ask before booking.</p>
+      </div>
+
+      <div class="faq-list" id="faq-container"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 data-bind="brandName">VoltSpec Electrical Services</h4>
+          <p data-bind="tagline">Fixed-Price, PEC-Compliant Condo &amp; Home Electrical Service</p>
+          <p>Service Hub: Makati · BGC/Taguig · Mandaluyong · Pasig/Ortigas</p>
+        </div>
+        <div>
+          <h4>Supervising Engineers</h4>
+          <div id="footer-supervisors"></div>
+        </div>
+        <div>
+          <h4>Bookings &amp; Support</h4>
+          <p>Viber / Mobile: <span data-bind="viberNumber">+63 9XX XXX XXXX</span></p>
+          <p>Email: <span data-bind="email">bookings@yourdomain.ph</span></p>
+          <p data-bind="paymentAccountNote">GCash / Bank Transfer to Official Company Account Only</p>
+        </div>
+      </div>
+      <div class="setup-banner" id="setup-banner" style="display:none;">
+        <strong>Owner Setup Reminder:</strong> Placeholder contact/license details detected. Open <code>estimator-app/config.js</code> in any text editor to set your brand name, Facebook Messenger username, Viber number, and PRC license numbers.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY BAR -->
+  <div class="mobile-bar" id="mobile-bar">
+    <div>
+      <div class="mb-label" id="mb-count">No services selected</div>
+      <div class="mb-total" id="mb-total">₱0</div>
+    </div>
+    <button type="button" class="mb-btn" id="mb-jump-btn">View Estimate &amp; Book</button>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
